@@ -4,6 +4,8 @@ A professional, multilingual desktop application for splitting large files and f
 
 ## Features
 
+<img width="1079" height="832" alt="Screenshot 2026-12-07 173443" src="https://github.com/user-attachments/assets/271b615a-44d1-4d13-8aa4-df351388cf92" />
+
 - Modern dark-themed graphical interface.
 - Support for 30 languages.
 - Large file and folder splitting.
